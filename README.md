@@ -16,9 +16,6 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 
 <img width="1920" height="698" alt="Fig abstract TAMOPSO" src="https://github.com/user-attachments/assets/608a0d0e-4d0a-455b-9fc1-99c2c2d8522a" />
 
-<img width="480" height="332" alt="Drones Camera Drone GIF by DJI México" src="https://github.com/user-attachments/assets/ca306bbd-625d-48e3-979c-1036ccfaf417" />
-
-<img width="350" height="350" alt="Flying Dji Mavic GIF by Banggood" src="https://github.com/user-attachments/assets/b1fb83bb-60e5-4a00-935e-cf5902901d4d" />
 
 
 [![Journal](https://img.shields.io/badge/Journal-Scientific%20Reports-blue)](https://www.nature.com/articles/s41598-026-42372-8)
@@ -35,7 +32,9 @@ This repository contains the source code used in the study:
 **"3D UAV Path Optimization Using a Task-Allocation and Archive-Guided Mutation Particle Swarm Optimization Algorithm"**
 
 
-<img width="1324" height="303" alt="image" src="https://github.com/user-attachments/assets/6c186db0-00b3-4161-b622-c7d6369e3dd2" />
+
+<img width="350" height="350" alt="Flying Dji Mavic GIF by Banggood" src="https://github.com/user-attachments/assets/b1fb83bb-60e5-4a00-935e-cf5902901d4d" />
+
 
 
 The project implements a three-dimensional unmanned aerial vehicle (UAV) flight-path planning framework based on the Task Allocation and Archive-Guided Mutation Particle Swarm Optimization (TAMOPSO) algorithm.
@@ -81,6 +80,7 @@ terrain_maps.mat # Benchmark terrain configurations
 /results_example
 sample_output.mat # Example output results
 
+<img width="1324" height="303" alt="image" src="https://github.com/user-attachments/assets/6c186db0-00b3-4161-b622-c7d6369e3dd2" />
 
 ## Requirements
 
@@ -121,6 +121,7 @@ https://github.com/farhoudrasoulie/TAMOPSO.git
 
 
 
+<img width="480" height="332" alt="Drones Camera Drone GIF by DJI México" src="https://github.com/user-attachments/assets/ca306bbd-625d-48e3-979c-1036ccfaf417" />
 
 
 # 3D UAV Path Optimization Using TAMOPSO
