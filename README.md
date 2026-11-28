@@ -1017,6 +1017,37 @@ https://www.nature.com/articles/s41598-026-42372-8
 https://github.com/farhoudrasoulie/TAMOPSO
 
 
+
+
+https://github.com/user-attachments/assets/df0c3d60-0411-4b55-86e2-3ff210318ed0
+
+
+https://github.com/user-attachments/assets/bc920eb2-f46d-4754-83eb-f829a2cdb392
+
+
+[![Algorithm](https://img.shields.io/badge/Algorithm-TAMOPSO-red)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Optimization](https://img.shields.io/badge/Optimization-Multi--Objective-blue)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Dimension](https://img.shields.io/badge/Environment-3D%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
+[![PSO](https://img.shields.io/badge/Method-Particle%20Swarm%20Optimization-orange)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Task Allocation](https://img.shields.io/badge/Method-Dynamic%20Task%20Allocation-green)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Mutation](https://img.shields.io/badge/Mutation-Adaptive%20L%C3%A9vy%20Flight-yellow)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Pareto](https://img.shields.io/badge/Archive-Pareto%20Optimization-blueviolet)](https://www.nature.com/articles/s41598-026-42372-8)
+[![UCI](https://img.shields.io/badge/Metric-Uniform%20Contribution%20Index-teal)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Application](https://img.shields.io/badge/Application-UAV%20Navigation-success)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Path Planning](https://img.shields.io/badge/Task-3D%20Path%20Planning-blue)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Collision Avoidance](https://img.shields.io/badge/Feature-Obstacle%20Avoidance-critical)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Terrain](https://img.shields.io/badge/Simulation-3D%20Terrain-orange)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Benchmark](https://img.shields.io/badge/Benchmark-14%20Algorithms-informational)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Simulation](https://img.shields.io/badge/Scenarios-7%20Peak%20%7C%2010%20Peak-green)](https://www.nature.com/articles/s41598-026-42372-8)
+[![MATLAB](https://img.shields.io/badge/MATLAB-R2024b-orange)](https://www.mathworks.com/products/matlab.html)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2011-blue)](https://www.microsoft.com/windows)
+[![Source Code](https://img.shields.io/badge/Source%20Code-GitHub-black?logo=github)](https://github.com/farhoudrasoulie/TAMOPSO)
+[![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41598--026--42372--8-blue)](https://doi.org/10.1038/s41598-026-42372-8)
+[![Open Access](https://img.shields.io/badge/Article-Open%20Access-brightgreen)](https://www.nature.com/articles/s41598-026-42372-8)
+[![License](https://img.shields.io/badge/Article%20License-CC%20BY--NC--ND%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
+
+
 <img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/d243168c-bcc5-40ae-a8ea-3a1e608ffae0" />
 
 <img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/42a2b649-e24f-441e-96ab-60f7f25971b8" />
