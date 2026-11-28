@@ -89,9 +89,6 @@ sample_output.mat # Example output results
 
 ## Requirements
 
-<img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/d243168c-bcc5-40ae-a8ea-3a1e608ffae0" />
-
-<img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/42a2b649-e24f-441e-96ab-60f7f25971b8" />
 The code was developed and tested using the following environment:
 
 ### Software
@@ -1019,3 +1016,7 @@ https://www.nature.com/articles/s41598-026-42372-8
 
 https://github.com/farhoudrasoulie/TAMOPSO
 
+
+<img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/d243168c-bcc5-40ae-a8ea-3a1e608ffae0" />
+
+<img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/42a2b649-e24f-441e-96ab-60f7f25971b8" />
