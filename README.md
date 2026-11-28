@@ -7,6 +7,30 @@
 
 
 
+[![Algorithm](https://img.shields.io/badge/Algorithm-TAMOPSO-red)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Optimization](https://img.shields.io/badge/Optimization-Multi--Objective-blue)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Dimension](https://img.shields.io/badge/Environment-3D%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
+[![PSO](https://img.shields.io/badge/Method-Particle%20Swarm%20Optimization-orange)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Task Allocation](https://img.shields.io/badge/Method-Dynamic%20Task%20Allocation-green)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Mutation](https://img.shields.io/badge/Mutation-Adaptive%20L%C3%A9vy%20Flight-yellow)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Pareto](https://img.shields.io/badge/Archive-Pareto%20Optimization-blueviolet)](https://www.nature.com/articles/s41598-026-42372-8)
+[![UCI](https://img.shields.io/badge/Metric-Uniform%20Contribution%20Index-teal)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Application](https://img.shields.io/badge/Application-UAV%20Navigation-success)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Path Planning](https://img.shields.io/badge/Task-3D%20Path%20Planning-blue)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Collision Avoidance](https://img.shields.io/badge/Feature-Obstacle%20Avoidance-critical)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Terrain](https://img.shields.io/badge/Simulation-3D%20Terrain-orange)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Benchmark](https://img.shields.io/badge/Benchmark-14%20Algorithms-informational)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Simulation](https://img.shields.io/badge/Scenarios-7%20Peak%20%7C%2010%20Peak-green)](https://www.nature.com/articles/s41598-026-42372-8)
+[![MATLAB](https://img.shields.io/badge/MATLAB-R2024b-orange)](https://www.mathworks.com/products/matlab.html)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2011-blue)](https://www.microsoft.com/windows)
+[![Source Code](https://img.shields.io/badge/Source%20Code-GitHub-black?logo=github)](https://github.com/farhoudrasoulie/TAMOPSO)
+[![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41598--026--42372--8-blue)](https://doi.org/10.1038/s41598-026-42372-8)
+[![Open Access](https://img.shields.io/badge/Article-Open%20Access-brightgreen)](https://www.nature.com/articles/s41598-026-42372-8)
+[![License](https://img.shields.io/badge/Article%20License-CC%20BY--NC--ND%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
+
+
+
 <img width="720" height="360" alt="SpxP" src="https://github.com/user-attachments/assets/fbc0ed59-dfe0-47e4-90a9-b5392f5b3454" />
 
 # 3D UAV Flight-Path Planning Using Task-Allocation &amp; Archive-Guided Mutation PSO (TAMOPSO)
@@ -14,6 +38,11 @@
 
 <img width="7800" height="3200" alt="Abstract" src="https://github.com/user-attachments/assets/f423b597-02ff-472e-b0db-01ec6713b52c" />
 
+
+https://github.com/user-attachments/assets/df0c3d60-0411-4b55-86e2-3ff210318ed0
+
+
+https://github.com/user-attachments/assets/bc920eb2-f46d-4754-83eb-f829a2cdb392
 
 **3D UAV Path Optimization Using a Task-Allocation and Archive-Guided Mutation Particle Swarm Optimization Algorithm:**
 Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inherently involves multiple, often conflicting objectives—minimizing route length and energy consumption, maximizing safety by avoiding no-fly zones and high-turbulence regions, and ensuring smooth maneuverability within kinematic limits. This study presents an enhanced adaptation of the Task Allocation and Archive-Guided Mutation Particle Swarm Optimization (TAMOPSO) algorithm to address these challenges. In the proposed framework, each candidate path is encoded as a sequence of discrete 3D waypoints, while dynamic task allocation partitions the swarm into role-specific subpopulations: global explorers for broad route discovery, local refiners for obstacle-proximal optimization, and altitude managers for vertical profile adjustment. An external archive of nondominated solutions, maintained through a uniform contribution index, preserves Pareto-front diversity and guides adaptive Lévy-flight mutations that balance global exploration with local refinement according to the swarm’s convergence state. The algorithm’s effectiveness is evaluated across benchmark terrains of varying complexity, including scenarios with seven and ten peaks, obstacle clusters, and restricted airspace constraints. Comparative results against fourteen baseline algorithms demonstrate that TAMOPSO achieves up to 60\% reduction in total flight distance, and 47\% faster convergence on average, while producing smoother trajectories and more uniformly distributed Pareto fronts. Extensive loop-based Monte Carlo experiments were implemented in the MATLAB environment, confirming the statistical robustness, computational efficiency, and scalability of the proposed approach. Overall, the integration of role-based task allocation and archive-driven adaptive mutation establishes TAMOPSO as a powerful and versatile framework for intelligent, real-time UAV path optimization in complex 3D mission environments.
@@ -29,6 +58,28 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 [![Year](https://img.shields.io/badge/Year-2026-green)](https://doi.org/10.1038/s41598-026-42372-8)
 [![Language](https://img.shields.io/badge/Language-MATLAB-orange)](https://www.mathworks.com/products/matlab.html)
 [![Research](https://img.shields.io/badge/Research-UAV%20Path%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
+
+
+[![Algorithm](https://img.shields.io/badge/Algorithm-TAMOPSO-red)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Optimization](https://img.shields.io/badge/Optimization-Multi--Objective-blue)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Dimension](https://img.shields.io/badge/Environment-3D%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
+[![PSO](https://img.shields.io/badge/Method-Particle%20Swarm%20Optimization-orange)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Task Allocation](https://img.shields.io/badge/Method-Dynamic%20Task%20Allocation-green)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Mutation](https://img.shields.io/badge/Mutation-Adaptive%20L%C3%A9vy%20Flight-yellow)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Pareto](https://img.shields.io/badge/Archive-Pareto%20Optimization-blueviolet)](https://www.nature.com/articles/s41598-026-42372-8)
+[![UCI](https://img.shields.io/badge/Metric-Uniform%20Contribution%20Index-teal)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Application](https://img.shields.io/badge/Application-UAV%20Navigation-success)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Path Planning](https://img.shields.io/badge/Task-3D%20Path%20Planning-blue)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Collision Avoidance](https://img.shields.io/badge/Feature-Obstacle%20Avoidance-critical)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Terrain](https://img.shields.io/badge/Simulation-3D%20Terrain-orange)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Benchmark](https://img.shields.io/badge/Benchmark-14%20Algorithms-informational)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Simulation](https://img.shields.io/badge/Scenarios-7%20Peak%20%7C%2010%20Peak-green)](https://www.nature.com/articles/s41598-026-42372-8)
+[![MATLAB](https://img.shields.io/badge/MATLAB-R2024b-orange)](https://www.mathworks.com/products/matlab.html)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2011-blue)](https://www.microsoft.com/windows)
+[![Source Code](https://img.shields.io/badge/Source%20Code-GitHub-black?logo=github)](https://github.com/farhoudrasoulie/TAMOPSO)
+[![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41598--026--42372--8-blue)](https://doi.org/10.1038/s41598-026-42372-8)
+[![Open Access](https://img.shields.io/badge/Article-Open%20Access-brightgreen)](https://www.nature.com/articles/s41598-026-42372-8)
+[![License](https://img.shields.io/badge/Article%20License-CC%20BY--NC--ND%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 
 # 3D UAV Path Optimization Using TAMOPSO
@@ -1015,36 +1066,6 @@ https://www.nature.com/articles/s41598-026-42372-8
 **Original MATLAB Code:**
 
 https://github.com/farhoudrasoulie/TAMOPSO
-
-
-
-
-https://github.com/user-attachments/assets/df0c3d60-0411-4b55-86e2-3ff210318ed0
-
-
-https://github.com/user-attachments/assets/bc920eb2-f46d-4754-83eb-f829a2cdb392
-
-
-[![Algorithm](https://img.shields.io/badge/Algorithm-TAMOPSO-red)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Optimization](https://img.shields.io/badge/Optimization-Multi--Objective-blue)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Dimension](https://img.shields.io/badge/Environment-3D%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
-[![PSO](https://img.shields.io/badge/Method-Particle%20Swarm%20Optimization-orange)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Task Allocation](https://img.shields.io/badge/Method-Dynamic%20Task%20Allocation-green)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Mutation](https://img.shields.io/badge/Mutation-Adaptive%20L%C3%A9vy%20Flight-yellow)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Pareto](https://img.shields.io/badge/Archive-Pareto%20Optimization-blueviolet)](https://www.nature.com/articles/s41598-026-42372-8)
-[![UCI](https://img.shields.io/badge/Metric-Uniform%20Contribution%20Index-teal)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Application](https://img.shields.io/badge/Application-UAV%20Navigation-success)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Path Planning](https://img.shields.io/badge/Task-3D%20Path%20Planning-blue)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Collision Avoidance](https://img.shields.io/badge/Feature-Obstacle%20Avoidance-critical)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Terrain](https://img.shields.io/badge/Simulation-3D%20Terrain-orange)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Benchmark](https://img.shields.io/badge/Benchmark-14%20Algorithms-informational)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Simulation](https://img.shields.io/badge/Scenarios-7%20Peak%20%7C%2010%20Peak-green)](https://www.nature.com/articles/s41598-026-42372-8)
-[![MATLAB](https://img.shields.io/badge/MATLAB-R2024b-orange)](https://www.mathworks.com/products/matlab.html)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2011-blue)](https://www.microsoft.com/windows)
-[![Source Code](https://img.shields.io/badge/Source%20Code-GitHub-black?logo=github)](https://github.com/farhoudrasoulie/TAMOPSO)
-[![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41598--026--42372--8-blue)](https://doi.org/10.1038/s41598-026-42372-8)
-[![Open Access](https://img.shields.io/badge/Article-Open%20Access-brightgreen)](https://www.nature.com/articles/s41598-026-42372-8)
-[![License](https://img.shields.io/badge/Article%20License-CC%20BY--NC--ND%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 
 
