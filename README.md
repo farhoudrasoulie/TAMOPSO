@@ -1,4 +1,5 @@
 # TAMOPSO
+<img width="402" height="268" alt="image" src="https://github.com/user-attachments/assets/75874343-fa5b-49ed-8fb3-0c46a17f4358" />
 
 [![Journal](https://img.shields.io/badge/Journal-Scientific%20Reports-blue)](https://www.nature.com/articles/s41598-026-42372-8)
 [![Year](https://img.shields.io/badge/Year-2026-green)](https://doi.org/10.1038/s41598-026-42372-8)
