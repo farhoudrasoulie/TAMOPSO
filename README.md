@@ -5,8 +5,6 @@
 [![Language](https://img.shields.io/badge/Language-MATLAB-orange)](https://www.mathworks.com/products/matlab.html)
 [![Research](https://img.shields.io/badge/Research-UAV%20Path%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
 
-
-
 [![Algorithm](https://img.shields.io/badge/Algorithm-TAMOPSO-red)](https://www.nature.com/articles/s41598-026-42372-8)
 [![Optimization](https://img.shields.io/badge/Optimization-Multi--Objective-blue)](https://www.nature.com/articles/s41598-026-42372-8)
 [![Dimension](https://img.shields.io/badge/Environment-3D%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
@@ -54,12 +52,13 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 
 
 
+# 3D UAV Path Optimization Using TAMOPSO
+
+
 [![Journal](https://img.shields.io/badge/Journal-Scientific%20Reports-blue)](https://www.nature.com/articles/s41598-026-42372-8)
 [![Year](https://img.shields.io/badge/Year-2026-green)](https://doi.org/10.1038/s41598-026-42372-8)
 [![Language](https://img.shields.io/badge/Language-MATLAB-orange)](https://www.mathworks.com/products/matlab.html)
 [![Research](https://img.shields.io/badge/Research-UAV%20Path%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
-
-
 [![Algorithm](https://img.shields.io/badge/Algorithm-TAMOPSO-red)](https://www.nature.com/articles/s41598-026-42372-8)
 [![Optimization](https://img.shields.io/badge/Optimization-Multi--Objective-blue)](https://www.nature.com/articles/s41598-026-42372-8)
 [![Dimension](https://img.shields.io/badge/Environment-3D%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
@@ -81,8 +80,6 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 [![Open Access](https://img.shields.io/badge/Article-Open%20Access-brightgreen)](https://www.nature.com/articles/s41598-026-42372-8)
 [![License](https://img.shields.io/badge/Article%20License-CC%20BY--NC--ND%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
-
-# 3D UAV Path Optimization Using TAMOPSO
 
 ## Overview
 This repository contains the source code used in the study:
