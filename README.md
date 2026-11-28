@@ -1,8 +1,8 @@
 # TAMOPSO
-# 3D UAV Flight-Path Planning Using Task-Allocation &amp; Archive-Guided Mutation PSO (TAMOPSO)
 
 <img width="720" height="360" alt="SpxP" src="https://github.com/user-attachments/assets/fbc0ed59-dfe0-47e4-90a9-b5392f5b3454" />
 
+# 3D UAV Flight-Path Planning Using Task-Allocation &amp; Archive-Guided Mutation PSO (TAMOPSO)
 
 
 <img width="7800" height="3200" alt="Abstract" src="https://github.com/user-attachments/assets/f423b597-02ff-472e-b0db-01ec6713b52c" />
@@ -66,7 +66,6 @@ Adaptive Lévy-flight mutation operators guide exploration and exploitation acco
 
 ## Repository Structure
 
-<img width="430" height="427" alt="Drone Cardinal GIF by Product Hunt" src="https://github.com/user-attachments/assets/cb6b2fe2-4463-45fa-a0a5-8c391163585a" />
 
 main.m # Main simulation entry point
 TAMOPSO.m # Core optimization algorithm
@@ -100,6 +99,8 @@ The following MATLAB toolboxes are required:
 - Global Optimization Toolbox (if available)
 
 ### Hardware (Recommended)
+<img width="430" height="427" alt="Drone Cardinal GIF by Product Hunt" src="https://github.com/user-attachments/assets/cb6b2fe2-4463-45fa-a0a5-8c391163585a" />
+
 - Processor: Intel i7 / equivalent or higher
 - RAM: Minimum 8 GB (16 GB recommended for Monte Carlo simulations)
 
@@ -119,14 +120,17 @@ main
 https://github.com/farhoudrasoulie/TAMOPSO.git
 
 
+<img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/d243168c-bcc5-40ae-a8ea-3a1e608ffae0" />
+
+<img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/42a2b649-e24f-441e-96ab-60f7f25971b8" />
 
 
-<img width="480" height="332" alt="Drones Camera Drone GIF by DJI México" src="https://github.com/user-attachments/assets/ca306bbd-625d-48e3-979c-1036ccfaf417" />
 
 
 # 3D UAV Path Optimization Using TAMOPSO
 ## Task-Allocation and Archive-Guided Mutation Particle Swarm Optimization
 
+<img width="480" height="332" alt="Drones Camera Drone GIF by DJI México" src="https://github.com/user-attachments/assets/ca306bbd-625d-48e3-979c-1036ccfaf417" />
 
 
 ---
