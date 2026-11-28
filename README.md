@@ -1,10 +1,11 @@
+# TAMOPSO
+
 [![Journal](https://img.shields.io/badge/Journal-Scientific%20Reports-blue)](https://www.nature.com/articles/s41598-026-42372-8)
 [![Year](https://img.shields.io/badge/Year-2026-green)](https://doi.org/10.1038/s41598-026-42372-8)
 [![Language](https://img.shields.io/badge/Language-MATLAB-orange)](https://www.mathworks.com/products/matlab.html)
 [![Research](https://img.shields.io/badge/Research-UAV%20Path%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
 
 
-# TAMOPSO
 
 <img width="720" height="360" alt="SpxP" src="https://github.com/user-attachments/assets/fbc0ed59-dfe0-47e4-90a9-b5392f5b3454" />
 
