@@ -122,8 +122,7 @@ All algorithms are implemented using native MATLAB functions.
 4. Set the repository folder as the working directory.
 5. Run:
 
-```matlab
-main
+
 https://github.com/farhoudrasoulie/TAMOPSO.git
 
 
