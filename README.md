@@ -20,6 +20,13 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 
 <img width="350" height="350" alt="Flying Dji Mavic GIF by Banggood" src="https://github.com/user-attachments/assets/b1fb83bb-60e5-4a00-935e-cf5902901d4d" />
 
+
+[![Journal](https://img.shields.io/badge/Journal-Scientific%20Reports-blue)](https://www.nature.com/articles/s41598-026-42372-8)
+[![Year](https://img.shields.io/badge/Year-2026-green)](https://doi.org/10.1038/s41598-026-42372-8)
+[![Language](https://img.shields.io/badge/Language-MATLAB-orange)](https://www.mathworks.com/products/matlab.html)
+[![Research](https://img.shields.io/badge/Research-UAV%20Path%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
+
+
 # 3D UAV Path Optimization Using TAMOPSO
 
 ## Overview
@@ -119,10 +126,7 @@ https://github.com/farhoudrasoulie/TAMOPSO.git
 # 3D UAV Path Optimization Using TAMOPSO
 ## Task-Allocation and Archive-Guided Mutation Particle Swarm Optimization
 
-[![Journal](https://img.shields.io/badge/Journal-Scientific%20Reports-blue)](https://www.nature.com/articles/s41598-026-42372-8)
-[![Year](https://img.shields.io/badge/Year-2026-green)](https://doi.org/10.1038/s41598-026-42372-8)
-[![Language](https://img.shields.io/badge/Language-MATLAB-orange)](https://www.mathworks.com/products/matlab.html)
-[![Research](https://img.shields.io/badge/Research-UAV%20Path%20Optimization-purple)](https://www.nature.com/articles/s41598-026-42372-8)
+
 
 ---
 
