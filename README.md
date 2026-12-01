@@ -956,9 +956,6 @@ Potential extensions include:
 
 ---
 
-<img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/d243168c-bcc5-40ae-a8ea-3a1e608ffae0" />
-
-<img width="651" height="366" alt="image" src="https://github.com/user-attachments/assets/42a2b649-e24f-441e-96ab-60f7f25971b8" />
 
 ## 18. Citation
 
