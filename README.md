@@ -77,13 +77,16 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 [![License](https://img.shields.io/badge/Article%20License-CC%20BY--NC--ND%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Great+Vibes&size=77&pause=1000&width=935&height=500&lines=Data+and+Metadata+Availability)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Great+Vibes&size=77&pause=1000&width=635&height=250&lines=Data+and+Metadata+Availability)](https://git.io/typing-svg)
+
+
 ## Overview
 This repository contains the source code used in the study:
 
 **"3D UAV Path Optimization Using a Task-Allocation and Archive-Guided Mutation Particle Swarm Optimization Algorithm"**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Great+Vibes&size=77&pause=1000&width=935&height=500&lines=Data+and+Metadata+Availability)](https://git.io/typing-svg)
-
 
 
 <img width="350" height="350" alt="Flying Dji Mavic GIF by Banggood" src="https://github.com/user-attachments/assets/b1fb83bb-60e5-4a00-935e-cf5902901d4d" />
