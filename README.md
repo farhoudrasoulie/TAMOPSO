@@ -92,6 +92,33 @@ This repository contains the source code used in the study:
 
 
 
+<div align="center">
+  <svg width="100%" height="75" viewBox="0 0 1000 75"
+       xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="luxWave" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#00D4FF"/>
+        <stop offset="25%" stop-color="#7B61FF"/>
+        <stop offset="50%" stop-color="#FF4ECD"/>
+        <stop offset="75%" stop-color="#FFB347"/>
+        <stop offset="100%" stop-color="#00E5A8"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 38 Q125 0 250 38 T500 38 T750 38 T1000 38"
+          fill="none" stroke="url(#luxWave)" stroke-width="3"
+          stroke-linecap="round" stroke-dasharray="18 12">
+      <animate attributeName="stroke-dashoffset"
+               from="0" to="-120" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 38 Q125 65 250 38 T500 38 T750 38 T1000 38"
+          fill="none" stroke="url(#luxWave)" stroke-width="1.5"
+          opacity="0.55">
+      <animate attributeName="stroke-dashoffset"
+               from="0" to="120" dur="5s" repeatCount="indefinite"/>
+    </path>
+  </svg>
+</div>
+
 
 The project implements a three-dimensional unmanned aerial vehicle (UAV) flight-path planning framework based on the Task Allocation and Archive-Guided Mutation Particle Swarm Optimization (TAMOPSO) algorithm.
 
