@@ -64,6 +64,409 @@
 
 
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body {
+  background: #071629;
+  margin: 20px;
+  font-family: Tahoma, sans-serif;
+}
+
+.banner {
+  overflow: hidden;
+  width: 100%;
+  border: 2px solid #d7b85b;
+  border-radius: 15px;
+  background: linear-gradient(90deg,
+    #06152b, #123e69, #071629);
+  box-shadow: 0 0 22px #c5a34c;
+  padding: 18px 0;
+}
+
+.moving-track {
+  display: flex;
+  width: max-content;
+  animation: moveRight 18s linear infinite;
+}
+
+.banner:hover .moving-track {
+  animation-play-state: paused;
+}
+
+.moving-content {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding-left: 35px;
+  white-space: nowrap;
+}
+
+.symbol {
+  font-size: 42px;
+  animation: sparkle 1s infinite alternate;
+}
+
+.message {
+  color: #fff;
+  font-size: 23px;
+  font-weight: bold;
+  text-shadow: 0 0 12px #e8c66a;
+}
+
+.gold { color: #f5d477; }
+.blue { color: #57caff; }
+
+@keyframes moveRight {
+  from { transform: translateX(0); }
+  to { transform: translateX(50%); }
+}
+
+@keyframes sparkle {
+  from { opacity: .45; transform: scale(.85); }
+  to { opacity: 1; transform: scale(1.18); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="banner">
+  <div class="moving-track">
+
+    <div class="moving-content">
+      <span class="symbol">🚨</span>
+      <span class="symbol gold">⬇️</span>
+      <span class="symbol">💎</span>
+      <span class="symbol blue">✨</span>
+      <span class="symbol">⭐</span>
+      <span class="symbol gold">🔔</span>
+      <span class="symbol">🎯</span>
+      <span class="symbol blue">⚡</span>
+      <span class="message">
+        ◆ توجه ویژه | لطفاً مطالعه فرمایید ◆
+      </span>
+      <span class="symbol">🚀</span>
+      <span class="symbol gold">✦</span>
+      <span class="symbol">👁️</span>
+    </div>
+
+    <div class="moving-content" aria-hidden="true">
+      <span class="symbol">🚨</span>
+      <span class="symbol gold">⬇️</span>
+      <span class="symbol">💎</span>
+      <span class="symbol blue">✨</span>
+      <span class="symbol">⭐</span>
+      <span class="symbol gold">🔔</span>
+      <span class="symbol">🎯</span>
+      <span class="symbol blue">⚡</span>
+      <span class="message">
+        ◆ توجه ویژه | لطفاً مطالعه فرمایید ◆
+      </span>
+      <span class="symbol">🚀</span>
+      <span class="symbol gold">✦</span>
+      <span class="symbol">👁️</span>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="lux-line" dir="rtl">
+  <span class="lux-icons">
+    ✦ ⬇ ✧ ⬇ ✦ ⬇ ✧ ⬇ ✦ ⬇ ✧
+  </span>
+  <span class="lux-message">
+    ◆ توجه ویژه | لطفاً مطالعه فرمایید ◆
+  </span>
+  <span class="lux-icons">
+    ✧ ⬇ ✦ ⬇ ✧ ⬇ ✦
+  </span>
+</div>
+
+<style>
+.lux-line {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 76px;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 24px;
+  white-space: nowrap;
+  overflow-x: auto;
+  border: 1px solid #d6b65d;
+  border-radius: 14px;
+  background: linear-gradient(
+    90deg,#06162c,#123b64,#071a34
+  );
+  box-shadow: 0 0 16px #b99a4c;
+}
+
+.lux-icons {
+  color: #e9c76a;
+  font-size: 25px;
+  letter-spacing: 5px;
+  animation: shine 1.1s infinite alternate;
+}
+
+.lux-message {
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+  text-shadow: 0 0 10px #e9c76a;
+  animation: shine 1.5s infinite alternate;
+}
+
+
+@keyframes shine {
+  from {opacity:.45; filter:brightness(.8);}
+  to {opacity:1; filter:brightness(1.7);}
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden Attention</title>
+
+<style>
+body {
+  background: #071629;
+  font-family: Tahoma, sans-serif;
+  text-align: center;
+}
+
+.attention {
+  display: inline-block;
+  margin: 30px auto;
+  padding: 18px 25px;
+  border: 2px solid #d9b45b;
+  border-radius: 18px;
+  background: linear-gradient(120deg,#061a35,#123e68,#061a35);
+  box-shadow: 0 0 18px #d9b45b;
+  animation: glow 2s infinite alternate;
+}
+
+.arrows {
+  font-size: 34px;
+  letter-spacing: 8px;
+  animation: blink 0.8s infinite alternate;
+}
+
+.message {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  text-shadow: 0 0 12px #d9b45b;
+}
+
+@keyframes blink {
+  from { opacity: .3; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(4px); }
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 8px #d9b45b; }
+  to { box-shadow: 0 0 28px #d9b45b; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="attention">
+  <div class="arrows">⬇️ ✨ ⬇️ ✨ ⬇️</div>
+  <div class="message">
+    🚨 توجه ویژه | لطفاً مطالعه فرمایید
+  </div>
+</div>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="text-align:center; direction:rtl;">
+
+  <div class="flash-arrows">
+
+    ⬇️　⬇️　⬇️　⬇️　⬇️　⬇️　⬇️
+
+  </div>
+
+  <div class="flash-text">
+
+    توجه کنید! لطفاً بخوانید
+
+  </div>
+
+</div>
+
+
+
+<style>
+
+.flash-arrows {
+
+  color: red;
+
+  font-size: 38px;
+
+  animation: blink 0.6s infinite alternate;
+
+}
+
+.flash-text {
+
+  color: red;
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+  animation: blink 0.6s infinite alternate;
+
+}
+
+@keyframes blink {
+
+  from {opacity: 1;}
+
+  to {opacity: 0.15;}
+
+}
+
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="text-align:center; direction:rtl;">
+  <div style="
+    display:inline-block;
+    color:red;
+    font-size:42px;
+    font-weight:bold;
+    animation:flash 0.7s infinite alternate;
+  ">
+    ⬇️
+  </div>
+  <div style="
+    color:red;
+    font-size:20px;
+    font-weight:bold;
+    animation:flash 0.7s infinite alternate;
+  ">
+    لطفاً اینجا را بخوانید
+  </div>
+</div>
+
+<style>
+@keyframes flash {
+  from {opacity:1; transform:scale(1);}
+  to {opacity:0.2; transform:scale(1.2);}
+}
+</style>
+
+
+
+
+
+
+
+
+
 **3D UAV Path Optimization Using a Task-Allocation and Archive-Guided Mutation Particle Swarm Optimization Algorithm:**
 Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inherently involves multiple, often conflicting objectives—minimizing route length and energy consumption, maximizing safety by avoiding no-fly zones and high-turbulence regions, and ensuring smooth maneuverability within kinematic limits. This study presents an enhanced adaptation of the Task Allocation and Archive-Guided Mutation Particle Swarm Optimization (TAMOPSO) algorithm to address these challenges. In the proposed framework, each candidate path is encoded as a sequence of discrete 3D waypoints, while dynamic task allocation partitions the swarm into role-specific subpopulations: global explorers for broad route discovery, local refiners for obstacle-proximal optimization, and altitude managers for vertical profile adjustment. An external archive of nondominated solutions, maintained through a uniform contribution index, preserves Pareto-front diversity and guides adaptive Lévy-flight mutations that balance global exploration with local refinement according to the swarm’s convergence state. The algorithm’s effectiveness is evaluated across benchmark terrains of varying complexity, including scenarios with seven and ten peaks, obstacle clusters, and restricted airspace constraints. Comparative results against fourteen baseline algorithms demonstrate that TAMOPSO achieves up to 60\% reduction in total flight distance, and 47\% faster convergence on average, while producing smoother trajectories and more uniformly distributed Pareto fronts. Extensive loop-based Monte Carlo experiments were implemented in the MATLAB environment, confirming the statistical robustness, computational efficiency, and scalability of the proposed approach. Overall, the integration of role-based task allocation and archive-driven adaptive mutation establishes TAMOPSO as a powerful and versatile framework for intelligent, real-time UAV path optimization in complex 3D mission environments.
 
