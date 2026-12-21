@@ -82,6 +82,7 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Great+Vibes&size=77&pause=1000&width=635&height=250&lines=Data+and+Metadata+Availability)](https://git.io/typing-svg)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=27&pause=1000&color=F718F7&width=435&lines=Readers+and+users+of+this+GitHub+repository+are+kindly+requested+to+consider+the+following+information+when+reviewing+the+research+materials.+For+ease+of+access%2C+reference%2C+and+reproducibility%2C+the+relevant+data+and+associated+metadata+have+been+collected%2C+organized%2C+and+made+available+in+the+following+directory%3A+**%60%5BFolder+Path%5D%60**.+This+directory+provides+a+centralized+location+for+accessing+the+materials+and+supporting+information+related+to+the+study.)](https://git.io/typing-svg)
 
 ## Overview
 This repository contains the source code used in the study:
