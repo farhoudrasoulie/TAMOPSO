@@ -1,26 +1,3 @@
-
-<div align="center">
-  <svg width="100%" height="55" viewBox="0 0 1200 55"
-       xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="arrowGradient">
-        <stop offset="0%" stop-color="#00D4FF"/>
-        <stop offset="30%" stop-color="#8B5CF6"/>
-        <stop offset="65%" stop-color="#EC4899"/>
-        <stop offset="100%" stop-color="#FBBF24"/>
-      </linearGradient>
-    </defs>
-    <path d="M10 27 H1170 L1140 7 M1170 27 L1140 47"
-          fill="none" stroke="url(#arrowGradient)"
-          stroke-width="3" stroke-linecap="round"
-          stroke-linejoin="round" stroke-dasharray="22 12">
-      <animate attributeName="stroke-dashoffset"
-               from="0" to="-136" dur="2.5s"
-               repeatCount="indefinite"/>
-    </path>
-  </svg>
-</div>
-
 # TAMOPSO
 
 [![Journal](https://img.shields.io/badge/Journal-Scientific%20Reports-blue)](https://www.nature.com/articles/s41598-026-42372-8)
@@ -59,13 +36,9 @@
 
 <img width="7800" height="3200" alt="Abstract" src="https://github.com/user-attachments/assets/f423b597-02ff-472e-b0db-01ec6713b52c" />
 
-
-<p align="center">
-  <img src="assets/github_luxury_rainbow_wave.gif"
+<img src="assets/github_luxury_rainbow_wave.gif"
        alt="Animated Luxury Rainbow Wave"
        width="100%">
-</p>
-
 
 **3D UAV Path Optimization Using a Task-Allocation and Archive-Guided Mutation Particle Swarm Optimization Algorithm:**
 Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inherently involves multiple, often conflicting objectives—minimizing route length and energy consumption, maximizing safety by avoiding no-fly zones and high-turbulence regions, and ensuring smooth maneuverability within kinematic limits. This study presents an enhanced adaptation of the Task Allocation and Archive-Guided Mutation Particle Swarm Optimization (TAMOPSO) algorithm to address these challenges. In the proposed framework, each candidate path is encoded as a sequence of discrete 3D waypoints, while dynamic task allocation partitions the swarm into role-specific subpopulations: global explorers for broad route discovery, local refiners for obstacle-proximal optimization, and altitude managers for vertical profile adjustment. An external archive of nondominated solutions, maintained through a uniform contribution index, preserves Pareto-front diversity and guides adaptive Lévy-flight mutations that balance global exploration with local refinement according to the swarm’s convergence state. The algorithm’s effectiveness is evaluated across benchmark terrains of varying complexity, including scenarios with seven and ten peaks, obstacle clusters, and restricted airspace constraints. Comparative results against fourteen baseline algorithms demonstrate that TAMOPSO achieves up to 60\% reduction in total flight distance, and 47\% faster convergence on average, while producing smoother trajectories and more uniformly distributed Pareto fronts. Extensive loop-based Monte Carlo experiments were implemented in the MATLAB environment, confirming the statistical robustness, computational efficiency, and scalability of the proposed approach. Overall, the integration of role-based task allocation and archive-driven adaptive mutation establishes TAMOPSO as a powerful and versatile framework for intelligent, real-time UAV path optimization in complex 3D mission environments.
