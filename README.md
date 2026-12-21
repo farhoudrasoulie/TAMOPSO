@@ -78,7 +78,6 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Great+Vibes&size=77&pause=1000&width=935&height=500&lines=Data+and+Metadata+Availability)](https://git.io/typing-svg)
 
 <!-- Data and Metadata Availability -->
 <p align="center">
@@ -87,7 +86,7 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 </p>
 
 <p align="justify">
-Readers and users of this GitHub repository are kindly requested to consider the following information when reviewing the research materials. For ease of access, reference, and reproducibility, the relevant data and associated metadata have been collected, organized, and made available in the following directory: <strong><code>[Folder Path]</code></strong>. This directory provides a centralized location for accessing the materials and supporting information related to the study.
+Readers and users of this GitHub repository are kindly requested to consider the following information when reviewing the research materials. For ease of access, reference, and reproducibility, the relevant data and associated metadata have been collected, organized, and made available in the following directory: <strong><code>Data and Metadata Availability</code></strong>. This directory provides a centralized location for accessing the materials and supporting information related to the study.
 </p>
 
 ## Overview
