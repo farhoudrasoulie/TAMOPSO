@@ -37,36 +37,31 @@
 <img width="7800" height="3200" alt="Abstract" src="https://github.com/user-attachments/assets/f423b597-02ff-472e-b0db-01ec6713b52c" />
 
 
-
-
-<!-- Animated Rainbow Wave Banner -->
+<!-- ✦ PREMIUM NEON RAINBOW WAVE -->
 <p align="center">
   <img
-    src="https://svg-banners.vercel.app/api?type=rainbow&amp;text1=&amp;width=1000&amp;height=100"
+    src="https://svg-banners.vercel.app/api?type=rainbow&amp;text1=&amp;width=1200&amp;height=90"
     width="100%"
-    alt="Rainbow Wave Banner"
+    alt="Premium Rainbow Wave"
   />
 </p>
 
-<!-- Luxury Gradient Divider -->
+<!-- ✦ LUXURY MULTICOLOR GRADIENT LINE -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient&amp;height=5&amp;section=header&amp;reversal=true"
+    src="https://capsule-render.vercel.app/api?type=rect&amp;height=4&amp;color=0:00E5FF,25:5865F2,50:9B5DE5,75:EC4899,100:FFC857&amp;section=header"
     width="100%"
-    alt="Gradient Divider"
+    alt="Neon Gradient Divider"
   />
 </p>
 
-<!-- Animated Neon Line -->
+<!-- ✦ ANIMATED DOWN ARROW -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=1&amp;duration=3000&amp;pause=0&amp;color=FF00FF&amp;center=true&amp;vCenter=true&amp;width=1000&amp;height=5&amp;lines=~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
-    width="100%"
-    alt="Animated Neon Separator"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=30&amp;duration=650&amp;pause=180&amp;color=00E5FF&amp;center=true&amp;vCenter=true&amp;width=100&amp;height=45&amp;lines=%E2%86%93;%E2%87%A3;%E2%87%A9"
+    alt="Animated Down Arrow"
   />
 </p>
-
-
 
 
 **3D UAV Path Optimization Using a Task-Allocation and Archive-Guided Mutation Particle Swarm Optimization Algorithm:**
