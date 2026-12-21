@@ -37,30 +37,10 @@
 <img width="7800" height="3200" alt="Abstract" src="https://github.com/user-attachments/assets/f423b597-02ff-472e-b0db-01ec6713b52c" />
 
 
-<!-- ✦ PREMIUM NEON RAINBOW WAVE -->
 <p align="center">
-  <img
-    src="https://svg-banners.vercel.app/api?type=rainbow&amp;text1=&amp;width=1200&amp;height=90"
-    width="100%"
-    alt="Premium Rainbow Wave"
-  />
-</p>
-
-<!-- ✦ LUXURY MULTICOLOR GRADIENT LINE -->
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&amp;height=4&amp;color=0:00E5FF,25:5865F2,50:9B5DE5,75:EC4899,100:FFC857&amp;section=header"
-    width="100%"
-    alt="Neon Gradient Divider"
-  />
-</p>
-
-<!-- ✦ ANIMATED DOWN ARROW -->
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=30&amp;duration=650&amp;pause=180&amp;color=00E5FF&amp;center=true&amp;vCenter=true&amp;width=100&amp;height=45&amp;lines=%E2%86%93;%E2%87%A3;%E2%87%A9"
-    alt="Animated Down Arrow"
-  />
+  <img src="assets/github_luxury_rainbow_wave.gif"
+       alt="Animated Luxury Rainbow Wave"
+       width="100%">
 </p>
 
 
