@@ -39,7 +39,32 @@
 
 
 
+<!-- Animated Rainbow Wave Banner -->
+<p align="center">
+  <img
+    src="https://svg-banners.vercel.app/api?type=rainbow&amp;text1=&amp;width=1000&amp;height=100"
+    width="100%"
+    alt="Rainbow Wave Banner"
+  />
+</p>
 
+<!-- Luxury Gradient Divider -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient&amp;height=5&amp;section=header&amp;reversal=true"
+    width="100%"
+    alt="Gradient Divider"
+  />
+</p>
+
+<!-- Animated Neon Line -->
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=1&amp;duration=3000&amp;pause=0&amp;color=FF00FF&amp;center=true&amp;vCenter=true&amp;width=1000&amp;height=5&amp;lines=~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    width="100%"
+    alt="Animated Neon Separator"
+  />
+</p>
 
 
 
