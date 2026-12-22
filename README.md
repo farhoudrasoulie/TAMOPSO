@@ -78,7 +78,7 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 
 
 
-<img width="1200" height="190" alt="github_luxury_rainbow_wave" src="https://github.com/user-attachments/assets/7c25d444-6a0b-4495-87cf-546b73c3c2d3" />
+<img width="1200" height="190" alt="github_luxury_rainbow_wave" src="https://github.com/user-attachments/assets/3077a2fb-88a0-4786-a74f-0daff38cf851" />
 
 
 
