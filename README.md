@@ -89,6 +89,10 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 Readers and users of this GitHub repository are kindly requested to consider the following information when reviewing the research materials. For ease of access, reference, and reproducibility, the relevant data and associated metadata have been collected, organized, and made available in the following directory: <strong><code>Data and Metadata Availability TAMOPSO 2026 and Data and Metadata Availability Sim Version V2 (Also, see Repository TAMOPSO)</code></strong>. This directory provides a centralized location for accessing the materials and supporting information related to the study.
 </p>
 
+<p align="justify">
+  The following figures illustrate simulations conducted in two terrain environments: a relatively simple environment with lower complexity and a more challenging environment with higher terrain complexity. Further details, simulation configurations, and results are available in the published article and this GitHub repository.
+</p>
+
 
 # An initial 3D visualization of the terrain used in two flight scenarios: a a simple landscape featuring seven peaks of moderate complexity, and b a more challenging environment containing ten distinct peaks.
 <img width="1770" height="1388" alt="41598_2026_42372_Fig4_HTML" src="https://github.com/user-attachments/assets/e4e490d7-5393-4d79-bf4f-3a07e31553a8" />
