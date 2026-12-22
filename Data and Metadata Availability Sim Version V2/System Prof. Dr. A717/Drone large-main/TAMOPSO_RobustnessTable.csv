@@ -1,0 +1,5 @@
+Algorithm,StdDev_PathCost,PValue_vs_FullTAMOPSO,Significant_at_0_05,SignificanceLevel,ComplexityOrder,AvgRuntime_s,AlgorithmStateMemory_MB,ConvergenceStabilityIndex
+Full TAMOPSO,0,1,0,alpha = 0.05,O(MaxIt*nPop*(nVar + nArchive*log2(nArchive) + C_cost)),43.0549412,1.8181266784668,1
+TAMOPSO-DTA,0,0,1,alpha = 0.05,O(MaxIt*nPop*(nVar + nArchive*log2(nArchive) + C_cost)),40.1849528,1.8181266784668,1
+TAMOPSO-ALM,0,0,1,alpha = 0.05,O(MaxIt*nPop*(nVar + nArchive*log2(nArchive) + C_cost)),32.3784555,1.8181266784668,1
+TAMOPSO-UCI,0,0,1,alpha = 0.05,O(MaxIt*nPop*(nVar + nArchive*log2(nArchive) + C_cost)),206.0753102,1.8181266784668,1
