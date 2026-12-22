@@ -89,6 +89,28 @@ Three-dimensional flight-path planning for unmanned aerial vehicles (UAVs) inher
 Readers and users of this GitHub repository are kindly requested to consider the following information when reviewing the research materials. For ease of access, reference, and reproducibility, the relevant data and associated metadata have been collected, organized, and made available in the following directory: <strong><code>Data and Metadata Availability</code></strong>. This directory provides a centralized location for accessing the materials and supporting information related to the study.
 </p>
 
+
+
+<!-- Simulation Environments: Figures 4 and 5 -->
+
+<h3 align="center">Simulation Environments</h3>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="Figures/Figure4.png" width="100%" alt="Lower-complexity terrain"/>
+      <sub><b>Figure 4.</b> Lower-complexity terrain environment</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="Figures/Figure5.png" width="100%" alt="Higher-complexity terrain"/>
+      <sub><b>Figure 5.</b> Higher-complexity terrain environment</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="justify">
+  Figures 4 and 5 illustrate simulations conducted in two terrain environments: a relatively simple environment with lower complexity and a more challenging environment with higher terrain complexity. Further details, simulation configurations, and results are available in the published article and this GitHub repository.
+</p>
 ## Overview
 This repository contains the source code used in the study:
 
