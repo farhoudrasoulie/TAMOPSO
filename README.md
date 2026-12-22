@@ -91,10 +91,12 @@ Readers and users of this GitHub repository are kindly requested to consider the
 
 
 # An initial 3D visualization of the terrain used in two flight scenarios: a a simple landscape featuring seven peaks of moderate complexity, and b a more challenging environment containing ten distinct peaks.
-<img width="1770" height="948" alt="41598_2026_42372_Fig5_HTML" src="https://github.com/user-attachments/assets/51dc1582-ec89-444f-9a77-2972de9f0b90" />
+<img width="1770" height="1388" alt="41598_2026_42372_Fig4_HTML" src="https://github.com/user-attachments/assets/e4e490d7-5393-4d79-bf4f-3a07e31553a8" />
+
 
 # Schematic depiction of Earth’s terrain boundary lines: a simple environment with seven distinct mountain peaks, and b complex environment with ten mountain peaks.
-<img width="1770" height="1388" alt="41598_2026_42372_Fig4_HTML" src="https://github.com/user-attachments/assets/e4e490d7-5393-4d79-bf4f-3a07e31553a8" />
+<img width="1770" height="948" alt="41598_2026_42372_Fig5_HTML" src="https://github.com/user-attachments/assets/51dc1582-ec89-444f-9a77-2972de9f0b90" />
+
 
 
 
